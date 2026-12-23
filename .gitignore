@@ -1,2 +1,6 @@
 .DS_Store
+.dart_tool/
 
+# Swift Package Manager
+.build/
+.swiftpm/
